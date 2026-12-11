@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-defense-analytics-engine",
+  "iv": "J0jd_i8xOBMPmM0_",
+  "authTag": "EYABFHeLLk_hUDVyBKlnog",
+  "ciphertext": "T-2SsADFVwjt9br4qGUopJHt-bEACh5MD8GJouMjNTt5_NaUhkBvZvCWNZSohuVkeCFEJB5BvRRR3FlkGkEfWw4TC9qOWAj2RkL0K4d0ZDtWjF4ViRZ7PfNjacezrzHoIYOR-6-7UjaRBajpujBXC6xF3P7_DTejHnlYWuUHnMtfNQaQZx9RDhFK6Y-Izjy0alXPdoZGVtjbUugmxXxuJ6-Z2POyJAesSCeOaxzLOAU_Bkwtt1DKgfmEPqy524dULNVj3IIxprDaums_FTyghj7Bn72nTAJhnbXHKIxzh8So0TNxtTK3c1gRMxJrGKI9eS_qkyvz8S494S4WzETHvO2UetjfVLQWu2Sh4sjwkbToW4ODaByvYyEUxs1n2HBK3BO54JvQhp7EiZEnwxfewEnw7SotIocV-8b6PetaG4XgX-kE0dHXUR-H-jmWPWAR6BPzROi-3rzTb4HJrzUOGnpVGwKtkhfu7gQhlRHJQFbA7lPOkYDeZ8G-O5CE6z033pyM5PqRj2yWyxCBawVYIDgx_GpHQXO44J468L3tg0GwCuwQaX8ONLQm0JAco1efup9nEY43maunEWi0jsE9lqrJ7Z5aoU3BHAROlZW3PGGAy8zMn313rYZ3u8LXmdCF0GqwXXoN1WaApUsyBd8yrP3psH1VljACZg_ue2m8_77zQr56BVJc9d_7mxEIDlMjtEJvpYXM_OInP8xEEy5eWcHj7Yf9wqZengC9mv_yztAv-nKnrpJY1823EVt3F0cVbeNZQHzaW00Vuw",
+  "encryptedAt": "2026-12-11T06:11:55.077Z"
+}
